@@ -8,9 +8,9 @@
 
 ## My Lab's RSS 📚
 <!-- BLOG-POST-LIST:START -->
-- [Next.js Inline Script 使用场景与替代方案](https://www.ruoduan.cn/blog/Nextjs-Inline-Script-use)
-- [我开源了一个精致的 Next.js 博客模板：Skyplume](https://www.ruoduan.cn/blog/Skyplume-blog-template)
-- [Term Proxy — 告别手改 shell profile，用 Tauri 2 打造跨平台终端代理管理工具](https://www.ruoduan.cn/blog/term-proxy)
-- [CryptoAdvisor AI — 纯前端 AI 加密投资分析工具，没有后端的 SPA 到底能做什么](https://www.ruoduan.cn/blog/cryptoadvisor-ai)
-- [升级blog &amp;  Vibe Coding 随笔](https://www.ruoduan.cn/blog/UpgradeBlog)
+- [Quarto 文学化编程与可复现数据报告：参数化批量渲染、renv 锁环境与问题驱动叙事架构](https://www.ruoduan.cn/blog/quarto-literate-programming-and-reproducible-data-reporting)
+- [AI 实验设计与不确定性审计：精确 McNemar 检验、群聚有效样本量与子群反转陷阱](https://www.ruoduan.cn/blog/ml-experimental-design-mcnemar-cluster-bootstrap-and-subgroup-reversal)
+- [NLP 文本表征与情感分析演进：子词切分、TF-IDF 数学剖析、VADER 到 Transformer 流水线](https://www.ruoduan.cn/blog/nlp-preprocessing-tfidf-and-transformer-sentiment-pipelines)
+- [Tidytext 文本挖掘实战：停用词否定陷阱、Bigram 共现拆解与多词典情感分析边界](https://www.ruoduan.cn/blog/tidytext-mining-bigrams-and-lexicon-sentiment-analysis)
+- [统计分类阈值与 OneR 极简基线哲学：敏感度特异度映射、optbin 逻辑分箱与卡方破平局](https://www.ruoduan.cn/blog/statistical-classification-thresholds-and-oner-baseline-philosophy)
 <!-- BLOG-POST-LIST:END -->
